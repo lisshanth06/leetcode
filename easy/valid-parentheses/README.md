@@ -52,3 +52,6 @@ Constraints:
 ## Solution
 
 See `Solution.java` in this folder.
+
+
+[Alternate solution](alternate-stack/)
