@@ -5,7 +5,7 @@ LeetCode solutions grouped by problem difficulty. Each problem folder contains i
 | Difficulty | Problems |
 |---|---:|
 | [Easy](easy/) | 60 |
-| [Medium](medium/) | 21 |
+| [Medium](medium/) | 22 |
 | [Hard](hard/) | 2 |
 
-**Total: 83 problems**
+**Total: 84 problems**

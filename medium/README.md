@@ -12,6 +12,7 @@
 - [Longest Consecutive Sequence](longest-consecutive-sequence/)
 - [LRU Cache](lru-cache/)
 - [Max Consecutive Ones III](max-consecutive-ones-iii/)
+- [Min Stack](min-stack/)
 - [Minimum Size Subarray Sum](minimum-size-subarray-sum/)
 - [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/)
 - [Product of Array Except Self](product-of-array-except-self/)
